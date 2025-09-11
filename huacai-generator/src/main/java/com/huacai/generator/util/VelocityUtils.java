@@ -16,7 +16,7 @@ import com.huacai.generator.domain.GenTableColumn;
 /**
  * 模板处理工具类
  *
- * @author wcy
+ * @author yhb
  */
 public class VelocityUtils
 {

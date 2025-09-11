@@ -7,7 +7,7 @@ import com.huacai.common.constant.Constants;
 /**
  * VelocityEngine工厂
  *
- * @author wcy
+ * @author yhb
  */
 public class VelocityInitializer
 {

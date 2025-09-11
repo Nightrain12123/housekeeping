@@ -6,7 +6,7 @@ import com.huacai.generator.domain.GenTableColumn;
 /**
  * 业务字段 数据层
  *
- * @author wcy
+ * @author yhb
  */
 public interface GenTableColumnMapper
 {

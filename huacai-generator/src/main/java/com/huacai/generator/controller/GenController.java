@@ -39,7 +39,7 @@ import com.huacai.generator.service.IGenTableService;
 /**
  * 代码生成 操作处理
  *
- * @author wcy
+ * @author yhb
  */
 @RestController
 @RequestMapping("/tool/gen")

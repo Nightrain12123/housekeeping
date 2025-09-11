@@ -11,7 +11,7 @@ import com.huacai.generator.domain.GenTableColumn;
 /**
  * 代码生成器 工具类
  *
- * @author wcy
+ * @author yhb
  */
 public class GenUtils
 {

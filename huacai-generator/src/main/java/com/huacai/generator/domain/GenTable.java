@@ -11,7 +11,7 @@ import com.huacai.common.utils.StringUtils;
 /**
  * 业务表 gen_table
  *
- * @author wcy
+ * @author yhb
  */
 public class GenTable extends BaseEntity
 {

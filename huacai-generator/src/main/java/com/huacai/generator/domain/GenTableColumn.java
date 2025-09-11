@@ -7,7 +7,7 @@ import com.huacai.common.utils.StringUtils;
 /**
  * 代码生成业务字段表 gen_table_column
  *
- * @author wcy
+ * @author yhb
  */
 public class GenTableColumn extends BaseEntity
 {

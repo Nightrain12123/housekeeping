@@ -7,7 +7,7 @@ import com.huacai.generator.domain.GenTable;
 /**
  * 业务 服务层
  *
- * @author wcy
+ * @author yhb
  */
 public interface IGenTableService
 {
